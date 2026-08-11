@@ -1,0 +1,36 @@
+body {
+ font-family: Arial;
+  background-color: 
+  white;
+  }
+
+ .box {
+  width: 500px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 20px;
+ }
+
+ h1 {
+  text-align: center;
+ color: darkgreen;
+  }
+
+ input, select, textarea {
+  width: 100%;
+ padding: 8px;
+  margin: 8px 0 15px;
+  box-sizing: border-box;
+ }
+
+ button {
+ background-color: darkgreen;
+ color: white;
+ padding: 10px 20px;
+ border: none;
+ cursor: pointer;
+ }
+  #message {
+  color: darkgreen;
+  text-align: center;
+  }
